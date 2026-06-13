@@ -1,0 +1,279 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Georgia', serif;
+  background: #0d0d14;
+  color: #e8e4d9;
+  min-height: 100vh;
+}
+
+.page {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 48px 20px 80px;
+}
+
+header {
+  margin-bottom: 36px;
+  text-align: center;
+}
+
+.header-gem {
+  font-size: 1.6rem;
+  color: #7060c0;
+  margin-bottom: 8px;
+  letter-spacing: 0.2em;
+  opacity: 0.8;
+}
+
+h1 {
+  font-size: 2rem;
+  font-weight: 400;
+  color: #f0ece0;
+  letter-spacing: 0.03em;
+  margin-bottom: 6px;
+}
+
+.sub {
+  font-size: 0.9rem;
+  color: #5a5060;
+  font-style: italic;
+}
+
+.card {
+  background: #12121c;
+  border: 1px solid #22203a;
+  border-radius: 14px;
+  padding: 28px;
+  margin-bottom: 28px;
+}
+
+.field {
+  margin-bottom: 22px;
+}
+
+.field-label {
+  display: block;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: #6a6070;
+  margin-bottom: 10px;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.chip {
+  padding: 7px 15px;
+  border-radius: 20px;
+  border: 1px solid #26223a;
+  background: transparent;
+  color: #7a7080;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  font-family: inherit;
+}
+
+.chip:hover {
+  border-color: #5a4f90;
+  color: #b0a8e0;
+  background: #1a1628;
+}
+
+.chip--on {
+  padding: 7px 15px;
+  border-radius: 20px;
+  border: 1px solid #7060c0;
+  background: #1c1830;
+  color: #ccc0f0;
+  font-size: 0.85rem;
+  cursor: pointer;
+  font-family: inherit;
+  box-shadow: 0 0 8px rgba(112, 96, 192, 0.2);
+  transition: all 0.15s ease;
+}
+
+.btn-row {
+  display: flex;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+.find-btn {
+  flex: 1;
+  padding: 13px;
+  background: linear-gradient(135deg, #352e6a, #4a3d88);
+  border: none;
+  border-radius: 8px;
+  color: #ddd8ff;
+  font-size: 0.95rem;
+  font-family: inherit;
+  cursor: pointer;
+  letter-spacing: 0.05em;
+  transition: background 0.2s, transform 0.1s;
+}
+
+.find-btn:hover { background: linear-gradient(135deg, #453878, #5a4898); }
+.find-btn:active { transform: scale(0.99); }
+
+.find-btn:disabled {
+  background: #1e1c30;
+  color: #40384a;
+  cursor: not-allowed;
+}
+
+.clear-btn {
+  padding: 13px 20px;
+  background: transparent;
+  border: 1px solid #2e2844;
+  border-radius: 8px;
+  color: #5a5070;
+  font-size: 0.85rem;
+  font-family: inherit;
+  cursor: pointer;
+  transition: all 0.15s;
+  letter-spacing: 0.03em;
+}
+
+.clear-btn:hover {
+  border-color: #5a4f80;
+  color: #9080b0;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.results {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.gem-card {
+  background: #12121c;
+  border: 1px solid #22203a;
+  border-radius: 12px;
+  padding: 22px;
+  display: flex;
+  gap: 18px;
+  animation: fadeUp 0.3s ease both;
+}
+
+.gem-left {
+  flex-shrink: 0;
+}
+
+.gem-emoji {
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.gem-right {
+  flex: 1;
+  min-width: 0;
+}
+
+.gem-header {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 6px;
+  flex-wrap: wrap;
+}
+
+.gem-name {
+  font-size: 1.1rem;
+  color: #f0ece0;
+}
+
+.gem-chakra {
+  font-size: 0.72rem;
+  color: #5a5070;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.match-badge {
+  font-size: 0.68rem;
+  padding: 2px 8px;
+  border-radius: 8px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-left: auto;
+}
+
+.match-perfect {
+  background: #241e3a;
+  color: #a090e0;
+  border: 1px solid #5040a0;
+}
+
+.match-strong {
+  background: #1e2530;
+  color: #6090c0;
+  border: 1px solid #304870;
+}
+
+.match-good {
+  background: #1e2020;
+  color: #508878;
+  border: 1px solid #2e5048;
+}
+
+.gem-desc {
+  font-size: 0.85rem;
+  color: #6a6270;
+  line-height: 1.65;
+  margin-bottom: 10px;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.tag {
+  font-size: 0.72rem;
+  padding: 3px 9px;
+  border-radius: 10px;
+  background: #1a1630;
+  color: #8070b0;
+  border: 1px solid #251f3a;
+}
+
+.gem-meta {
+  font-size: 0.75rem;
+  color: #4a4460;
+  display: flex;
+  gap: 14px;
+}
+
+.meta-item {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.empty {
+  text-align: center;
+  padding: 40px;
+  color: #4a4460;
+  font-style: italic;
+}
+
+@media (max-width: 480px) {
+  header { text-align: left; }
+  h1 { font-size: 1.6rem; }
+  .card { padding: 18px; }
+  .gem-card { padding: 16px; }
+  .match-badge { margin-left: 0; }
+}

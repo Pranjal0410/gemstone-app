@@ -1,0 +1,222 @@
+export const gemstones = [
+  {
+    name: "Amethyst",
+    emoji: "🪬",
+    color: ["Purple"],
+    moods: ["Calm", "Spiritual", "Focused"],
+    intentions: ["Peace", "Clarity", "Healing"],
+    description: "A violet quartz known for calming the mind and enhancing intuition.",
+    properties: ["Calming", "Intuition", "Protection", "Spiritual"],
+    chakra: "Crown",
+    element: "Air"
+  },
+  {
+    name: "Rose Quartz",
+    emoji: "🌸",
+    color: ["Pink"],
+    moods: ["Calm", "Creative"],
+    intentions: ["Love", "Healing", "Peace"],
+    description: "The stone of unconditional love, opening the heart to compassion and self-care.",
+    properties: ["Love", "Compassion", "Self-care", "Gentle"],
+    chakra: "Heart",
+    element: "Water"
+  },
+  {
+    name: "Black Tourmaline",
+    emoji: "🖤",
+    color: ["Black"],
+    moods: ["Protected"],
+    intentions: ["Confidence", "Peace"],
+    description: "A powerful protective stone that repels negative energy and grounds you.",
+    properties: ["Protection", "Grounding", "Shielding", "Strength"],
+    chakra: "Root",
+    element: "Earth"
+  },
+  {
+    name: "Citrine",
+    emoji: "🌟",
+    color: ["Yellow"],
+    moods: ["Energized", "Creative"],
+    intentions: ["Abundance", "Confidence"],
+    description: "The merchant's stone, attracting success, abundance, and positive energy.",
+    properties: ["Abundance", "Joy", "Manifestation", "Energy"],
+    chakra: "Solar Plexus",
+    element: "Fire"
+  },
+  {
+    name: "Lapis Lazuli",
+    emoji: "🔵",
+    color: ["Blue"],
+    moods: ["Spiritual", "Focused"],
+    intentions: ["Clarity", "Confidence", "Peace"],
+    description: "Ancient wisdom stone that enhances truth, communication, and inner vision.",
+    properties: ["Truth", "Wisdom", "Communication", "Inner Vision"],
+    chakra: "Third Eye",
+    element: "Water"
+  },
+  {
+    name: "Malachite",
+    emoji: "🟢",
+    color: ["Green"],
+    moods: ["Energized", "Creative", "Protected"],
+    intentions: ["Abundance", "Healing", "Clarity"],
+    description: "Transformation stone that absorbs negative energy and supports emotional healing.",
+    properties: ["Transformation", "Healing", "Growth", "Protection"],
+    chakra: "Heart",
+    element: "Earth"
+  },
+  {
+    name: "Clear Quartz",
+    emoji: "💎",
+    color: ["Clear"],
+    moods: ["Focused", "Spiritual", "Calm"],
+    intentions: ["Clarity", "Healing", "Abundance"],
+    description: "The master healer — amplifies intentions and energy of every stone around it.",
+    properties: ["Amplifier", "Clarity", "Healing", "Balance"],
+    chakra: "All",
+    element: "All"
+  },
+  {
+    name: "Red Jasper",
+    emoji: "🔴",
+    color: ["Red"],
+    moods: ["Energized", "Protected"],
+    intentions: ["Confidence", "Abundance"],
+    description: "A grounding stone of endurance, stamina, and physical vitality.",
+    properties: ["Vitality", "Grounding", "Endurance", "Courage"],
+    chakra: "Root",
+    element: "Earth"
+  },
+  {
+    name: "Labradorite",
+    emoji: "🌈",
+    color: ["Blue", "Purple", "Clear"],
+    moods: ["Spiritual", "Creative", "Focused"],
+    intentions: ["Clarity", "Confidence", "Love"],
+    description: "The stone of magic and transformation, awakening intuition and psychic abilities.",
+    properties: ["Magic", "Intuition", "Transformation", "Mystery"],
+    chakra: "Third Eye",
+    element: "Water"
+  },
+  {
+    name: "Carnelian",
+    emoji: "🟠",
+    color: ["Red"],
+    moods: ["Energized", "Creative"],
+    intentions: ["Confidence", "Abundance", "Love"],
+    description: "Fiery orange stone of motivation, courage, and creative force.",
+    properties: ["Motivation", "Courage", "Creativity", "Action"],
+    chakra: "Sacral",
+    element: "Fire"
+  },
+  {
+    name: "Selenite",
+    emoji: "🤍",
+    color: ["Clear"],
+    moods: ["Calm", "Spiritual"],
+    intentions: ["Peace", "Clarity", "Healing"],
+    description: "A high-vibration crystal that cleanses energy and promotes mental clarity.",
+    properties: ["Purification", "Clarity", "High Vibration", "Calm"],
+    chakra: "Crown",
+    element: "Air"
+  },
+  {
+    name: "Tiger's Eye",
+    emoji: "🐯",
+    color: ["Yellow"],
+    moods: ["Focused", "Protected", "Energized"],
+    intentions: ["Confidence", "Abundance", "Clarity"],
+    description: "Stone of focus and willpower, balancing action with inner wisdom.",
+    properties: ["Focus", "Willpower", "Confidence", "Balance"],
+    chakra: "Solar Plexus",
+    element: "Fire"
+  },
+  {
+    name: "Moonstone",
+    emoji: "🌙",
+    color: ["Clear", "Pink"],
+    moods: ["Calm", "Spiritual", "Creative"],
+    intentions: ["Love", "Healing", "Peace"],
+    description: "Feminine divine stone linked to intuition, new beginnings, and inner cycles.",
+    properties: ["Intuition", "Femininity", "New Beginnings", "Cycles"],
+    chakra: "Third Eye",
+    element: "Water"
+  },
+  {
+    name: "Obsidian",
+    emoji: "⚫",
+    color: ["Black"],
+    moods: ["Protected", "Focused"],
+    intentions: ["Clarity", "Healing", "Confidence"],
+    description: "Volcanic glass that cuts through illusions and shields against negativity.",
+    properties: ["Truth", "Protection", "Grounding", "Clarity"],
+    chakra: "Root",
+    element: "Earth"
+  },
+  {
+    name: "Emerald",
+    emoji: "💚",
+    color: ["Green"],
+    moods: ["Calm", "Spiritual"],
+    intentions: ["Love", "Abundance", "Healing"],
+    description: "Stone of successful love and abundance, opening the heart to prosperity.",
+    properties: ["Love", "Prosperity", "Loyalty", "Renewal"],
+    chakra: "Heart",
+    element: "Earth"
+  },
+  {
+    name: "Aquamarine",
+    emoji: "🔷",
+    color: ["Blue"],
+    moods: ["Calm", "Creative"],
+    intentions: ["Peace", "Clarity", "Love"],
+    description: "Sea-blue stone of courage and calm communication, soothing anxiety.",
+    properties: ["Courage", "Calm", "Communication", "Flow"],
+    chakra: "Throat",
+    element: "Water"
+  },
+  {
+    name: "Pyrite",
+    emoji: "✨",
+    color: ["Yellow"],
+    moods: ["Energized", "Focused"],
+    intentions: ["Abundance", "Confidence"],
+    description: "Fool's gold that attracts real wealth — a stone of manifestation and action.",
+    properties: ["Wealth", "Manifestation", "Willpower", "Action"],
+    chakra: "Solar Plexus",
+    element: "Earth"
+  },
+  {
+    name: "Fluorite",
+    emoji: "🟣",
+    color: ["Purple", "Green", "Clear"],
+    moods: ["Focused", "Calm", "Creative"],
+    intentions: ["Clarity", "Peace", "Healing"],
+    description: "Rainbow stone that brings mental order, absorbs confusion, and sharpens focus.",
+    properties: ["Focus", "Mental Clarity", "Order", "Learning"],
+    chakra: "Third Eye",
+    element: "Air"
+  },
+  {
+    name: "Garnet",
+    emoji: "❤️",
+    color: ["Red"],
+    moods: ["Energized", "Creative"],
+    intentions: ["Love", "Confidence", "Abundance"],
+    description: "Deep red stone of passion, devotion, and energizing life force.",
+    properties: ["Passion", "Devotion", "Energy", "Commitment"],
+    chakra: "Root",
+    element: "Fire"
+  },
+  {
+    name: "Blue Kyanite",
+    emoji: "🌀",
+    color: ["Blue"],
+    moods: ["Spiritual", "Calm", "Focused"],
+    intentions: ["Peace", "Clarity", "Healing"],
+    description: "Self-cleansing stone that aligns all chakras and encourages truthful communication.",
+    properties: ["Alignment", "Truth", "Self-cleansing", "Calm"],
+    chakra: "Throat",
+    element: "Air"
+  }
+];
